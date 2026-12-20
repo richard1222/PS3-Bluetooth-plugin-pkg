@@ -1,0 +1,16 @@
+# PS3 Bluetooth Plugin for 3rd Party Headphones
+
+> Bluetooth plugin package research for PS3 (Rebug 4.84.2). No Makefile; build/apply info in HOW_TO_APPLY.md and FULL_README.md. Agent entry point: read README.md for full content and credits, AGENTS.md for working rules, and this file for the map. Hardware-test status is only what README/docs explicitly state; never claim untested builds work.
+
+## Start here
+
+- [README.md](README.md): full project description, instructions, status and credits
+- [AGENTS.md](AGENTS.md): rules for scanning/coding agents working in this repo
+- [HOW_TO_APPLY.md](HOW_TO_APPLY.md): repository path
+- [FULL_README.md](FULL_README.md): repository path
+- [BT_FINAL_SUMMARY.md](BT_FINAL_SUMMARY.md): repository path
+- [plugin](plugin): repository path
+
+## Optional
+
+- [GitHub repository](https://github.com/richard1222/PS3-Bluetooth-plugin-pkg): source, issues and releases
